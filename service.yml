@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Service
+
+metadata:
+  name: my-svc
+
+spec:
+  type: ClusterIP
+
+  selector:
+    app: todo
+
+  ports:
+  - port: 700
+    targetPort: 8000
